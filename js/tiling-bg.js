@@ -54,7 +54,9 @@
   const HAS_BANNER = !!bannerEl;
   // Banner pages (home) use a STRAIGHT-bottomed header strip drawn OVER the banner;
   // non-banner pages use the JAGGED header. Either way the header is accent tiles.
-  const STRAIGHT = HAS_BANNER;
+  // A page without a banner can still ask for the straight strip by putting the
+  // class "header-straight" on its <body> (e.g. trojantrot.html).
+  const STRAIGHT = HAS_BANNER || document.body.classList.contains("header-straight");
 
   let W=0, DOCH=0, tiles=[], grid=null, cell=90, scale=1, ox=0, oy=0;
   let MAX_TILE_H=0;   // tallest tile on screen; sets how far one can hang down

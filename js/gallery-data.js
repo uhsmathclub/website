@@ -22,8 +22,8 @@ window.GALLERY_IMAGES = [
   { "file": "2023-aime-qualifiers.jpg", "caption": "2023 AIME Qualifiers!" },
   { "file": "2023-math-madness.jpg", "caption": "Math Madness 2023" },
   { "file": "2024-cmm-integration-bee.jpg", "caption": "Raymond Luo competed at the 2024 CMM Integration Bee!" },
-  { "file": "scmc-usc-tommy-trojan.jpg", "caption": "Southern California Mathematics Competition; USC Tommy the Trojan Statue" },
-  { "file": "smt-group-dinner.jpg", "caption": "Stanford Math Tournament Group Dinner" },
+  { "file": "2025-scmc-usc-tommy-trojan.jpg", "caption": "Southern California Mathematics Competition; USC Tommy the Trojan Statue" },
+  { "file": "2025-smt-group-dinner.jpg", "caption": "Stanford Math Tournament Group Dinner" },
   { "file": "2024-2025-board.jpg", "caption": "2024-2025 Board" },
   { "file": "2025-2026-board.jpg", "caption": "2025-2026 Board" },
 ];

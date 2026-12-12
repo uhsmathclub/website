@@ -443,6 +443,8 @@ Rules of thumb:
 ├── gallery.html            Photo gallery (photos from js/gallery-data.js)
 ├── lecture-archive.html    Lectures (text from content/lecture-archive.md)
 ├── contact.html            Contact (email link)
+├── trojantrot.html         Trojan Trot fundraiser (text from content/trojantrot.md);
+│                           not in the menu — share the /trojantrot link
 ├── 404.html                Shown for an address that doesn't exist;
 │                           displays "404" then sends you to the home page
 │
@@ -451,7 +453,8 @@ Rules of thumb:
 │   ├── board.md
 │   ├── awards.md
 │   ├── lecture-archive.md
-│   └── minutes.md
+│   ├── minutes.md
+│   └── trojantrot.md
 │
 ├── assets/
 │   ├── images/             Photos, the gallery pictures, and math-club.svg

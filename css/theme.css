@@ -468,3 +468,9 @@ body.nav-open .mobile-nav{display:block;}
 @media (min-width:861px){
   .mobile-nav{display:none !important;}
 }
+
+/* Trojan Trot page (content/trojantrot.md): centred sign-up button + photo row */
+.markdown-body .cta-row{text-align:center;margin:8px 0 26px;}
+.markdown-body .photo-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:18px 0 6px;}
+.markdown-body .photo-row img{height:220px;width:auto;max-width:100%;object-fit:cover;margin:0;}
+@media (max-width:600px){ .markdown-body .photo-row img{height:auto;width:100%;} }
